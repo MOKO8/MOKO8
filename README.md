@@ -73,8 +73,8 @@ const moko8 = {
 ### 📊 GitHub Analytics
 
 <p align="center">
-  <img height="170em" src="https://github-readme-stats.vercel.app/api?username=MOKO8&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="MOKO8 GitHub Stats" />
-  <img height="170em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MOKO8&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=MOKO8&theme=tokyonight" alt="MOKO8 GitHub Stats" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=MOKO8&theme=tokyonight" alt="Top Languages" />
 </p>
 
 <p align="center">
@@ -83,6 +83,12 @@ const moko8 = {
 
 <p align="center">
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=MOKO8&theme=tokyo-night&hide_border=true&area=true" alt="GitHub Activity Graph" />
+</p>
+
+### 🏆 GitHub Trophies
+
+<p align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=MOKO8&theme=tokyonight&no-frame=true&no-bg=true&row=1&column=6" alt="MOKO8 GitHub Trophies" />
 </p>
 
 ---
