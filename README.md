@@ -85,12 +85,6 @@ const moko8 = {
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=MOKO8&theme=tokyo-night&hide_border=true&area=true" alt="GitHub Activity Graph" />
 </p>
 
-### 🏆 GitHub Trophies
-
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=MOKO8&theme=tokyonight&no-frame=true&no-bg=true&row=1&column=6" alt="MOKO8 GitHub Trophies" />
-</p>
-
 ---
 
 <!-- Animated Footer Banner -->
